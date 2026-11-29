@@ -1,0 +1,76 @@
+{
+  "seeds": [
+    17,
+    18,
+    19,
+    20,
+    21
+  ],
+  "blocks": {
+    "original": [
+      1,
+      2,
+      3
+    ],
+    "fresh": [
+      4,
+      5,
+      6
+    ]
+  },
+  "steps": 1000,
+  "dt_s": 0.05,
+  "goal_radius_m": 0.2,
+  "cache_size": 16,
+  "mix_components": true,
+  "ranking": "squared GP-predicted planar speed",
+  "hard_tolerance": 1e-10,
+  "soft_tolerance": 1e-08,
+  "change_threshold_mps": 1e-06,
+  "original_C_array_check": true,
+  "rng_prefix": 20261127,
+  "inputs_sha256": {
+    "config.json": "b9f057678cda3aeed41967903c7774b6d6940704ef32310d32962fdaf6d7d211",
+    "gp.npz": "31c0351cb568ce51548076fc546f084bba9844b29f0c38830c1e0b31566f57cb",
+    "networks.pt": "457ac21cd024b0b6529e7587e198842d89b47707232bcaf6579f04be764d193b"
+  },
+  "python": "3.11.16",
+  "numpy": "1.26.4",
+  "torch": "2.8.0+cu128",
+  "scipy": "1.17.1",
+  "osqp": "1.1.3",
+  "device": "CPU",
+  "torch_threads": 1,
+  "timings_s": {
+    "original": {
+      "C": [
+        23.464556300023105,
+        23.536412499990547,
+        23.786621000006562
+      ],
+      "D": [
+        13.848695199994836,
+        13.92275269998936,
+        14.081319799995981
+      ]
+    },
+    "fresh": {
+      "C": [
+        25.289550799992867
+      ],
+      "D": [
+        14.016170399991097
+      ]
+    }
+  },
+  "random_draws_sha256": {
+    "original": {
+      "actor": "1b515fefc37ce1c692d07d13eb7d35c7e8a76700b312572d807420c46e1bc45e",
+      "sensor": "43cbe9898f1cb07f482ea74720e6153469a6338f1cb669af7840c2ac54d11ba7"
+    },
+    "fresh": {
+      "actor": "00f83781d08bc65173e12c9e83face7bfe31c34d1da5137fe2214db30fa9b92d",
+      "sensor": "a91335c9415861797e0cf0c8ef091927766d56e91ecead91c61ef8b99d6453c3"
+    }
+  }
+}

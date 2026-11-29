@@ -1,0 +1,91 @@
+{
+  "stage": "three_clear",
+  "seeds": [
+    17,
+    17,
+    17,
+    18,
+    18,
+    18,
+    19,
+    19,
+    19,
+    20,
+    20,
+    20,
+    21,
+    21,
+    21
+  ],
+  "modes": [
+    "raw",
+    "clock",
+    "event",
+    "raw",
+    "clock",
+    "event",
+    "raw",
+    "clock",
+    "event",
+    "raw",
+    "clock",
+    "event",
+    "raw",
+    "clock",
+    "event"
+  ],
+  "worlds": 1,
+  "epochs": 200,
+  "horizon": 1000,
+  "update_every_vector_steps": 1,
+  "paired_replay_and_policy_draws": true,
+  "batch": 256,
+  "capacity": 10000,
+  "hidden": 256,
+  "actor_lr": 0.0001,
+  "critic_lr": 0.0003,
+  "discount": 0.99,
+  "entropy": 0.2,
+  "tau": 0.005,
+  "dt": 0.05,
+  "parent": null,
+  "parent_row": 2,
+  "positions": [
+    [
+      -2.5,
+      -2.5,
+      0.7649928327109102
+    ],
+    [
+      -2.5,
+      2.5,
+      -0.4636476090008061
+    ],
+    [
+      2.5,
+      -2.5,
+      2.131959739083249
+    ]
+  ],
+  "goals": [
+    [
+      2.5,
+      2.3
+    ],
+    [
+      1.2,
+      0.65
+    ],
+    [
+      0.3,
+      1.0
+    ]
+  ],
+  "obstacles": [],
+  "device": "cuda",
+  "torch": "2.8.0+cu128",
+  "numpy": "1.26.4",
+  "python": "3.11.16",
+  "hardware": "NVIDIA GeForce RTX 5080",
+  "optimizer_execution": "eager"
+}

@@ -32,6 +32,8 @@ python plot_events.py results --no-window
 python run_experiment.py --out my_replay --timing-repeats 3
 ```
 
+On the first replay, the runner automatically joins the three checkpoint parts and verifies the restored weights against the original SHA-256 digest. For standalone baseline scripts, run `python restore_weights.py` first.
+
 The first script redraws the chart from the saved traces. The second runs both batches, audits the resulting trajectories and writes them to a new directory. Choose a fresh output directory for each run. The replay includes byte-level checks of the frozen inputs and original baseline arrays. Different numerical libraries or hardware can change floating-point results.
 
 ## Files

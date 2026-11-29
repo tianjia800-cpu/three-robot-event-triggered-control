@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+rerun_*/
+my_replay*/
+
+
+reference/baseline/source_data/networks.pt
